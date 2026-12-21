@@ -1,0 +1,36 @@
+# Local caches and OS noise
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+node_modules/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Do not add local secrets, data, models or private artefacts
+.env
+.env.*
+!.env.example
+*.db
+*.sqlite
+*.sqlite3
+*.pem
+*.key
+*.p12
+*.jks
+*.npy
+*.pt
+*.pth
+*.onnx
+*.bin
+*.param
+config.local.json
+outputs/
+backups/
+
+# Scratch outputs from local verification
+*.log
+pytest-tmp*/

@@ -1,0 +1,39 @@
+1
+00:00:00,000 --> 00:00:06,000
+Engineering Portfolio — AI systems, built to be verified. SmartKitchen, Hanlin Console and developer tooling.
+
+2
+00:00:06,000 --> 00:00:12,000
+I build the whole path — and show my work. AI engineering, product systems and operating discipline.
+
+3
+00:00:12,000 --> 00:00:20,500
+SmartKitchen: from one photo to a recorded meal. HarmonyOS NEXT, FastAPI and on-device ncnn.
+
+4
+00:00:20,500 --> 00:00:28,500
+93.76% on internal validation; 92.27% PC-evaluated student; 24/25 emulator demo; true INT8 rejected at 1/25.
+
+5
+00:00:28,500 --> 00:00:37,500
+Performance and negative results: thread profiling lead, faster load without faster inference, and INT8 rejected.
+
+6
+00:00:37,500 --> 00:00:45,500
+Hanlin Console: a local multi-model coding console with routed chat, fixed-role council and serial isolated duels.
+
+7
+00:00:45,500 --> 00:00:54,000
+Fixed workflows, explicit permission. Four permission tiers, approvals, backup, ledger and rollback; no swarm or OS sandbox.
+
+8
+00:00:54,000 --> 00:01:02,000
+Tests are evidence — and so are their limits. 187 collected; 186 passed + 1 skipped with expected environment; default: 185 passed + 1 failed + 1 skipped.
+
+9
+00:01:02,000 --> 00:01:08,500
+Developer tooling: dsh-harmonyos-arkts and the small dsh-draft-counter plugin.
+
+10
+00:01:08,500 --> 00:01:15,000
+Read the evidence. github.com/spike-faye-lei/Engineering-Portfolio

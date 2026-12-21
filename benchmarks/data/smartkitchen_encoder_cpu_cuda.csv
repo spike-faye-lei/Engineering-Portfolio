@@ -1,0 +1,3 @@
+device,first_call_ms,subsequent_mean_ms,subsequent_median_ms,peak_gpu_memory_mib,min_cosine_similarity_vs_cpu,n_images,scope
+CPU,71.49,69.33,70.00,,1.0,15,Pure CLIP image encoder; preprocessing outside timed region; same process; CPU then CUDA; no production dispatch change.
+CUDA_RTX_4060_Laptop,389.41,5.65,5.58,599.01,0.999648,15,Warmed CUDA calls much faster; first call includes initialization; pure encoder only; not end-to-end speed-up.

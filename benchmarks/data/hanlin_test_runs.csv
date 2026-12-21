@@ -1,0 +1,4 @@
+run_id,environment,collected,passed,failed,skipped,duration_s,notes
+default_env_isolated_audit_copy,OLLAMA_MODELS at current model directory,187,185,1,1,86.08,Failure: test_protected_path hard-codes a legacy model-drive path; not a general path-protection failure. Skip: real Ollama smoke (offline).
+expected_model_dir_isolated_audit_copy,OLLAMA_MODELS set to the legacy directory expected by one test,187,186,0,1,89.00,Skip: real Ollama smoke (offline). Reproducible only in the private audit copy; fixtures not shipped in portfolio.
+patched_portability_isolated_copy,portable test patch applied in isolated copy; default model dir,187,186,0,1,85.25,Preflight patch; not applied to the original project. FACTS strict passed after patch.

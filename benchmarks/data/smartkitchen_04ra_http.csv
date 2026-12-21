@@ -1,0 +1,6 @@
+scenario,server_mean_ms,server_p50_ms,server_p95_ms,server_max_ms,client_mean_ms,client_p50_ms,client_p95_ms,failures_pct,hot_requests_n
+single_ingredient_15_class_ensemble,276.4,280.1,298.5,300.2,296.3,299.6,316.5,0.0,30
+25_class_homestyle_dish_3_of_4_members,169.4,164.8,191.1,197.2,191.7,189.7,216.2,0.0,30
+segmented_meal_yolo_plus_instance_classifiers,597.5,599.6,638.0,644.4,615.2,615.6,657.0,0.0,30
+meal_3x3_grid_fallback,236.4,230.1,270.1,273.2,256.9,257.2,293.0,0.0,30
+nutrition_recompute_lookup,4.0,3.2,7.1,8.3,24.5,27.7,33.6,0.0,30

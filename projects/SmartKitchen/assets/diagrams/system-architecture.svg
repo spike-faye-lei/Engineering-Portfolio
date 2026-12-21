@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-label="SmartKitchen system architecture portfolio view">
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="8.4" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#B94E28"/></marker>
+</defs>
+<rect width="1440" height="900" fill="#F6F1E8"/>
+<rect x="0" y="0" width="1440" height="5" fill="#B94E28"/>
+<text x="48" y="55" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="30" font-weight="720" fill="#202722" text-anchor="start">SmartKitchen · System Architecture</text>
+<text x="49" y="82" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#5E6963" text-anchor="start">Portfolio view of the project structure. Solid cards: implemented, with local evidence. Dashed cards: experimental, optional, or not fully verified.</text>
+<text x="1392" y="54" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9.6" font-weight="650" fill="#B94E28" text-anchor="end" letter-spacing="1.1">CASE STUDY  ·  SNAPSHOT 2026-12-21</text>
+<line x1="48" y1="102" x2="1392" y2="102" stroke="#D8CFC0" stroke-width="1"/>
+<rect x="48" y="122" width="370" height="570" rx="16" fill="#FFFDF8" stroke="#D8CFC0" stroke-width="1.5"/>
+<rect x="478" y="122" width="418" height="570" rx="16" fill="#FFFDF8" stroke="#D8CFC0" stroke-width="1.5"/>
+<rect x="956" y="122" width="436" height="570" rx="16" fill="#FFFDF8" stroke="#D8CFC0" stroke-width="1.5"/>
+<text x="72" y="158" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="17.2" font-weight="700" fill="#202722" text-anchor="start">1 · HarmonyOS NEXT client</text>
+<text x="72" y="178" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#5E6963" text-anchor="start">ArkTS / ArkUI · 20 routes · 5-tab IA</text>
+<line x1="72" y1="192" x2="394" y2="192" stroke="#D8CFC0" stroke-width="1"/>
+<rect x="68" y="207" width="330" height="66" rx="10" fill="#FFFDF8" stroke="#D8CFC0" stroke-width="1.25"/>
+<text x="82" y="229" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.8" font-weight="650" fill="#202722" text-anchor="start">Capture &amp; recognition entry</text>
+<text x="82" y="246.0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.7" font-weight="400" fill="#5E6963" text-anchor="start">Camera, gallery and built-in samples.</text>
+<text x="82" y="259.5" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.7" font-weight="400" fill="#5E6963" text-anchor="start">User explicitly chooses what to submit.</text>
+<rect x="68" y="283" width="330" height="66" rx="10" fill="#FFFDF8" stroke="#D8CFC0" stroke-width="1.25"/>
+<text x="82" y="305" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.8" font-weight="650" fill="#202722" text-anchor="start">On-device ncnn runtime (FP32)</text>
+<text x="82" y="322.0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.7" font-weight="400" fill="#5E6963" text-anchor="start">Emulator demo set 24/25 · UI avg 80 ms.</text>
+<text x="82" y="335.5" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.7" font-weight="400" fill="#5E6963" text-anchor="start">INT8 disabled · no real-device accuracy claim.</text>
+<rect x="68" y="359" width="330" height="66" rx="10" fill="#FFFDF8" stroke="#D8CFC0" stroke-width="1.25"/>
+<text x="82" y="381" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.8" font-weight="650" fill="#202722" text-anchor="start">Result confirmation</text>
+<text x="82" y="398.0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.7" font-weight="400" fill="#5E6963" text-anchor="start">User reviews the label, confidence and portion.</text>
+<text x="82" y="411.5" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.7" font-weight="400" fill="#5E6963" text-anchor="start">No record is written before this step.</text>
+<rect x="68" y="435" width="330" height="66" rx="10" fill="#FFFDF8" stroke="#D8CFC0" stroke-width="1.25"/>
+<text x="82" y="457" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.8" font-weight="650" fill="#202722" text-anchor="start">Account-scoped local state</text>
+<text x="82" y="474.0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.7" font-weight="400" fill="#5E6963" text-anchor="start">Server + account namespaces; stale results discarded.</text>
+<text x="82" y="487.5" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.7" font-weight="400" fill="#5E6963" text-anchor="start">Safe stores, offline notices and resets.</text>
+<rect x="68" y="511" width="330" height="66" rx="10" fill="#FFFDF8" stroke="#B94E28" stroke-width="1.25" stroke-dasharray="5 4"/>
+<text x="82" y="533" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.8" font-weight="650" fill="#202722" text-anchor="start">Model updater (experimental)</text>
+<text x="82" y="550.0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.7" font-weight="400" fill="#5E6963" text-anchor="start">Signed manifest, SHA-256, generation rollback.</text>
+<text x="82" y="563.5" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.7" font-weight="400" fill="#5E6963" text-anchor="start">Default OFF · T1/T3–T7 emulator evidence only.</text>
+<rect x="68" y="587" width="330" height="66" rx="10" fill="#FFFDF8" stroke="#D8CFC0" stroke-width="1.25"/>
+<text x="82" y="609" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.8" font-weight="650" fill="#202722" text-anchor="start">Local-first UX</text>
+<text x="82" y="626.0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.7" font-weight="400" fill="#5E6963" text-anchor="start">Offline recognition remains usable.</text>
+<text x="82" y="639.5" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.7" font-weight="400" fill="#5E6963" text-anchor="start">Recording requires a configured backend.</text>
+<text x="72" y="680" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.2" font-weight="500" fill="#77817B" text-anchor="start">Evidence: HarmonyOS API 24 x86_64 emulator only — no retail-phone certification.</text>
+<text x="502" y="158" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="17.2" font-weight="700" fill="#202722" text-anchor="start">2 · FastAPI backend</text>
+<text x="502" y="178" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#5E6963" text-anchor="start">Python 3.11 · local-first · 20+ API modules · SQLite</text>
+<line x1="502" y1="192" x2="872" y2="192" stroke="#D8CFC0" stroke-width="1"/>
+<rect x="498" y="207" width="378" height="66" rx="10" fill="#FFFDF8" stroke="#D8CFC0" stroke-width="1.25"/>
+<text x="512" y="229" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.8" font-weight="650" fill="#202722" text-anchor="start">API boundary &amp; auth</text>
+<text x="512" y="246.0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.7" font-weight="400" fill="#5E6963" text-anchor="start">JWT on protected routes · validation · error envelope.</text>
+<text x="512" y="259.5" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.7" font-weight="400" fill="#5E6963" text-anchor="start">CORS off by default · loopback bind · log scrubbing.</text>
+<rect x="498" y="283" width="378" height="66" rx="10" fill="#FFFDF8" stroke="#D8CFC0" stroke-width="1.25"/>
+<text x="512" y="305" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.8" font-weight="650" fill="#202722" text-anchor="start">Recognition &amp; meal APIs</text>
+<text x="512" y="322.0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.7" font-weight="400" fill="#5E6963" text-anchor="start">Upload / JSON requests call the model services.</text>
+<text x="512" y="335.5" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.7" font-weight="400" fill="#5E6963" text-anchor="start">Results return to the client for confirmation.</text>
+<rect x="498" y="359" width="378" height="66" rx="10" fill="#FFFDF8" stroke="#D8CFC0" stroke-width="1.25"/>
+<text x="512" y="381" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.8" font-weight="650" fill="#202722" text-anchor="start">Nutrition, history &amp; reports</text>
+<text x="512" y="398.0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.7" font-weight="400" fill="#5E6963" text-anchor="start">Daily summaries, trends, export, recipes, health.</text>
+<text x="512" y="411.5" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.7" font-weight="400" fill="#5E6963" text-anchor="start">Face-auth module exists; not part of this showcase.</text>
+<rect x="498" y="435" width="378" height="66" rx="10" fill="#FFFDF8" stroke="#D8CFC0" stroke-width="1.25"/>
+<text x="512" y="457" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.8" font-weight="650" fill="#202722" text-anchor="start">AI dietitian (optional integration)</text>
+<text x="512" y="474.0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.7" font-weight="400" fill="#5E6963" text-anchor="start">Operator-configured external LLM; offline guidance fallback.</text>
+<text x="512" y="487.5" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.7" font-weight="400" fill="#5E6963" text-anchor="start">Paid / online path not verified in latest QA.</text>
+<rect x="498" y="511" width="378" height="66" rx="10" fill="#FFFDF8" stroke="#B94E28" stroke-width="1.25" stroke-dasharray="5 4"/>
+<text x="512" y="533" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.8" font-weight="650" fill="#202722" text-anchor="start">Model manifest &amp; files (experimental)</text>
+<text x="512" y="550.0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.7" font-weight="400" fill="#5E6963" text-anchor="start">Raw signed manifest bytes · strict path containment.</text>
+<text x="512" y="563.5" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.7" font-weight="400" fill="#5E6963" text-anchor="start">Immutable cache headers · no auth on artifact files.</text>
+<rect x="498" y="587" width="378" height="66" rx="10" fill="#FFFDF8" stroke="#D8CFC0" stroke-width="1.25"/>
+<text x="512" y="609" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.8" font-weight="650" fill="#202722" text-anchor="start">Data store</text>
+<text x="512" y="626.0" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.7" font-weight="400" fill="#5E6963" text-anchor="start">New SQLite DB on first run; no real user data packaged.</text>
+<text x="512" y="639.5" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.7" font-weight="400" fill="#5E6963" text-anchor="start">Migration and rollback paths covered by local tests.</text>
+<text x="502" y="668" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.2" font-weight="500" fill="#77817B" text-anchor="start">Default bind 127.0.0.1; TLS expected via reverse proxy.</text>
+<text x="502" y="684" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.2" font-weight="500" fill="#77817B" text-anchor="start">No production topology or internal service addresses are published.</text>
+<text x="980" y="158" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="17.2" font-weight="700" fill="#202722" text-anchor="start">3 · Server model services</text>
+<text x="980" y="178" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#5E6963" text-anchor="start">In-process calls from recognition APIs · research evidence</text>
+<line x1="980" y1="192" x2="1368" y2="192" stroke="#D8CFC0" stroke-width="1"/>
+<rect x="978" y="204" width="392" height="58" rx="10" fill="#FFFDF8" stroke="#D8CFC0" stroke-width="1.25"/>
+<text x="992" y="226" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.8" font-weight="650" fill="#202722" text-anchor="start">Dish ensemble · 4 members</text>
+<text x="992" y="242" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.7" font-weight="500" fill="#2F6760" text-anchor="start">Internal 25-class validation: 93.76% top-1 (2,511 / 2,678)</text>
+<text x="992" y="256" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.1" font-weight="400" fill="#5E6963" text-anchor="start">Not general-world accuracy · 2026-11-05/06 · internal set</text>
+<rect x="978" y="270" width="392" height="58" rx="10" fill="#FFFDF8" stroke="#D8CFC0" stroke-width="1.25"/>
+<text x="992" y="292" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.8" font-weight="650" fill="#202722" text-anchor="start">End-side dish student v10 · 25 classes</text>
+<text x="992" y="308" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.7" font-weight="500" fill="#2F6760" text-anchor="start">PC internal validation: 92.27% top-1 (center, 2,678 images)</text>
+<text x="992" y="322" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.1" font-weight="400" fill="#5E6963" text-anchor="start">Aligned preprocessing · device-level accuracy was not measured</text>
+<rect x="978" y="336" width="392" height="58" rx="10" fill="#FFFDF8" stroke="#D8CFC0" stroke-width="1.25"/>
+<text x="992" y="358" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.8" font-weight="650" fill="#202722" text-anchor="start">Whole-meal analysis · research</text>
+<text x="992" y="374" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.7" font-weight="500" fill="#2F6760" text-anchor="start">49 meal images: segmentation F1 0.503 vs grid F1 0.364</text>
+<text x="992" y="388" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.1" font-weight="400" fill="#5E6963" text-anchor="start">Paired per-image p = 0.0077; not a production accuracy claim</text>
+<rect x="964" y="410" width="420" height="272" rx="13" fill="#FBF7F0" stroke="#D8CFC0" stroke-width="1.35" stroke-dasharray="6 5"/>
+<text x="984" y="436" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14.2" font-weight="700" fill="#202722" text-anchor="start">4 · Research &amp; optional paths</text>
+<text x="984" y="454" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.2" font-weight="400" fill="#5E6963" text-anchor="start">Dashed boundaries: not product commitments or deployment claims.</text>
+<rect x="984" y="468" width="380" height="46" rx="8" fill="#FFFDF8" stroke="#D6C8B8" stroke-width="1.0" stroke-dasharray="4 3"/>
+<text x="996" y="485" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="650" fill="#202722" text-anchor="start">Edge-cloud cascade · offline experiment</text>
+<text x="996" y="498" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9.8" font-weight="400" fill="#5E6963" text-anchor="start">TinyCNN gate → cloud refinement evaluated on internal data.</text>
+<text x="996" y="509" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9.8" font-weight="400" fill="#5E6963" text-anchor="start">Not enabled in the product · no deployment claim.</text>
+<rect x="984" y="519" width="380" height="46" rx="8" fill="#FFFDF8" stroke="#D6C8B8" stroke-width="1.0" stroke-dasharray="4 3"/>
+<text x="996" y="536" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="650" fill="#202722" text-anchor="start">Board + MQTT bridge · prototype</text>
+<text x="996" y="549" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9.8" font-weight="400" fill="#5E6963" text-anchor="start">Firmware / protocol source exists; board not received.</text>
+<text x="996" y="560" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9.8" font-weight="400" fill="#5E6963" text-anchor="start">No hardware run · no MQTT field deployment.</text>
+<rect x="984" y="570" width="380" height="46" rx="8" fill="#FFFDF8" stroke="#D6C8B8" stroke-width="1.0" stroke-dasharray="4 3"/>
+<text x="996" y="587" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="650" fill="#202722" text-anchor="start">INT8 / QAT · negative or unused results</text>
+<text x="996" y="600" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9.8" font-weight="400" fill="#5E6963" text-anchor="start">INT8 emulator trial 1/25 → rejected; FP32 restored.</text>
+<text x="996" y="611" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9.8" font-weight="400" fill="#5E6963" text-anchor="start">TinyCNN PTQ 74.44% is simulation only; QAT not used.</text>
+<rect x="984" y="621" width="380" height="46" rx="8" fill="#FFFDF8" stroke="#D6C8B8" stroke-width="1.0" stroke-dasharray="4 3"/>
+<text x="996" y="638" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="650" fill="#202722" text-anchor="start">Model OTA · end-to-end</text>
+<text x="996" y="651" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9.8" font-weight="400" fill="#5E6963" text-anchor="start">Emulator T1/T3–T7 evidence; public HTTPS E2E incomplete.</text>
+<text x="996" y="662" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9.8" font-weight="400" fill="#5E6963" text-anchor="start">Default-OFF feature · real-device install not certified.</text>
+<line x1="421" y1="323" x2="473" y2="323" stroke="#B94E28" stroke-width="1.8" marker-end="url(#arrow)"/>
+<text x="447" y="310" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="650" fill="#B94E28" text-anchor="middle">HTTPS</text>
+<text x="447" y="340" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.0" font-weight="650" fill="#B94E28" text-anchor="middle">+ JWT</text>
+<text x="447" y="356" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="8.8" font-weight="500" fill="#77817B" text-anchor="middle">explicit</text>
+<line x1="899" y1="240" x2="951" y2="240" stroke="#B94E28" stroke-width="1.8" marker-end="url(#arrow)"/>
+<text x="925" y="228" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9.0" font-weight="650" fill="#B94E28" text-anchor="middle">in-process</text>
+<rect x="48" y="710" width="1344" height="146" rx="16" fill="#25302A" stroke="#25302A" stroke-width="0"/>
+<text x="72" y="738" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9.7" font-weight="650" fill="#EFB28F" text-anchor="start" letter-spacing="1.25">EVIDENCE AT A GLANCE</text>
+<text x="1368" y="738" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="500" fill="#AAB6AE" text-anchor="end">Local evidence · not a production SLA</text>
+<line x1="72" y1="750" x2="1368" y2="750" stroke="#435149" stroke-width="1"/>
+<text x="72" y="794" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="25" font-weight="700" fill="#FFE8D7" text-anchor="start">206 / 206</text>
+<text x="72" y="816" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.8" font-weight="650" fill="#F1F4F0" text-anchor="start">ArkTS unit tests</text>
+<text x="72" y="835" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9.8" font-weight="400" fill="#AEBAB2" text-anchor="start">2026-12-21 · local Hvigor run</text>
+<line x1="388" y1="764" x2="388" y2="838" stroke="#435149" stroke-width="1"/>
+<text x="406" y="794" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="25" font-weight="700" fill="#FFE8D7" text-anchor="start">192 + 1</text>
+<text x="406" y="816" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.8" font-weight="650" fill="#F1F4F0" text-anchor="start">backend tests</text>
+<text x="406" y="835" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9.8" font-weight="400" fill="#AEBAB2" text-anchor="start">passed + skipped · 2026-12-20</text>
+<line x1="722" y1="764" x2="722" y2="838" stroke="#435149" stroke-width="1"/>
+<text x="740" y="794" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="25" font-weight="700" fill="#FFE8D7" text-anchor="start">24 / 25</text>
+<text x="740" y="816" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.8" font-weight="650" fill="#F1F4F0" text-anchor="start">emulator demo set</text>
+<text x="740" y="835" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9.8" font-weight="400" fill="#AEBAB2" text-anchor="start">FP32 ncnn · UI avg 80 ms · not a phone</text>
+<line x1="1056" y1="764" x2="1056" y2="838" stroke="#435149" stroke-width="1"/>
+<text x="1074" y="794" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="25" font-weight="700" fill="#FFE8D7" text-anchor="start">93.76%</text>
+<text x="1074" y="816" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.8" font-weight="650" fill="#F1F4F0" text-anchor="start">internal 25-class top-1</text>
+<text x="1074" y="835" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="9.8" font-weight="400" fill="#AEBAB2" text-anchor="start">2,511 / 2,678 · not generalization</text>
+<text x="48" y="885" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.2" font-weight="400" fill="#6E7872" text-anchor="start">Scope boundary: this repository includes no weights, datasets, training/compression code, internal prompts, or real user records. See benchmarks/ and docs/project-status.md.</text>
+</svg>

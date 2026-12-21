@@ -1,0 +1,3 @@
+threads,load_s,first_image_ms,mean_ms,p50_ms,p95_ms,peak_working_set_mib,top1_matches,top3_matches,errors,n_images,scope
+24,8.03,278.94,207.95,203.34,239.74,2322.5,465/472,472/472,0,472,One run; internal image manifest; 15-class ingredient stack; includes decode/preprocess/ensemble; excludes HTTP/concurrency/mobile; not production setting.
+4,10.46,238.38,160.41,153.20,218.74,2296.4,465/472,472/472,0,472,Same one-run profiling experiment; mean 22.9% lower; slower load; not a tuned production setting.

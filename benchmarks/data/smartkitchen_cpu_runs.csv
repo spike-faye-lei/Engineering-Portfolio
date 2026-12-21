@@ -1,0 +1,4 @@
+run,role,models_loaded,load_s,first_inference_ms,mean_ms,p50_ms,p95_ms,peak_rss_mib,label_matches,scope
+A,baseline_documentation_run,3,24.59,358.41,202.57,194.85,281.56,2094.64,30/30,30 internal images; single run; not comparable as a controlled A/B pair to B/C.
+B,before_weight_read_change,3,85.10,564.25,258.47,238.98,395.20,2097.07,30/30,Single B/C pair; same predictions sample-by-sample.
+C,after_weight_read_change,3,65.52,554.82,272.89,259.39,446.41,1960.38,30/30,Load time lower; warm mean/P95 higher; one uncontrolled run each; not evidence of inference speed-up or regression.

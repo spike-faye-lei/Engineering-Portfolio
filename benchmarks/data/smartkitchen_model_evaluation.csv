@@ -1,0 +1,21 @@
+id,task,model_or_path,evaluation_set,n,metric,value,unit,scope,status
+ME01,dish_25_class,serving_4_member_ensemble,internal_validation_25_class,2678,top1_accuracy,93.76,percent,Internal validation only; not general-world accuracy; 4th member needs a local CLIP JIT cache.,current_serving_headline
+ME02,dish_25_class,serving_4_member_ensemble,internal_validation_25_class,2678,top1_count,2511,images,Same internal validation run as ME01.,current_serving_headline
+ME03,dish_25_class,serving_4_member_ensemble,internal_validation_25_class,2678,conservative_lower_bound_top1,93.73,percent,"2,510/2,678; conservative bound; internal validation only.",current_serving_headline
+ME04,dish_25_class,student_v10_mobilenetv3_large,internal_validation_25_class,2678,top1_accuracy_center_crop,92.27,percent,PC evaluation of the on-device student; center crop; not device accuracy.,current_student_pc
+ME05,dish_25_class,student_v10_mobilenetv3_large,internal_validation_25_class,2678,top3_accuracy_center_crop,98.66,percent,"PC evaluation; same 2,678 images.",current_student_pc
+ME06,dish_25_class,teacher_5_member_offline,internal_validation_25_class,2678,top1_accuracy,94.06,percent,Offline experiment only; not wired into serving.,offline_only
+ME07,dish_25_class,student_v10_mobilenetv3_large,synthetic_stress_set_9_classes_x30,270,top1_accuracy,64.81,percent,Qwen-Image-generated 1024px images; 9 classes x 30; not real photography; not full 25 classes.,research_negative_signal
+ME08,dish_25_class,student_v10_mobilenetv3_large,synthetic_stress_set_9_classes_x30,270,top3_accuracy,85.56,percent,Same synthetic stress set; research domain-shift signal.,research_negative_signal
+ME09,external_3_class_reference,student_v10_mobilenetv3_large,approximate_food101_3class_mapping,750,top1_accuracy,21.47,percent,External 3-class approximate mapping; historical domain-gap reference; not comparable to internal 92.27.,historical_reference
+ME10,external_3_class_reference,teacher_5_member_offline,approximate_food101_3class_mapping,750,top1_accuracy,27.20,percent,Same approximate external reference; historical.,historical_reference
+ME11,on_device_demo,ncnn_fp32,emulator_demo_set_25_images,25,matched_examples,24,images,HarmonyOS API 24 x86_64 emulator; fixed demo set; not an accuracy number; not a real phone.,accepted_default
+ME12,on_device_demo,ncnn_fp32,emulator_demo_set_25_images,25,ui_average_latency,80,ms,UI-displayed mean across 25 images; includes first image; excludes first model loading; not independently instrumented.,accepted_default
+ME13,on_device_demo,ncnn_int8_temporary_build,emulator_demo_set_25_images,25,matched_examples,1,images,"PC-quantised artifact ~4,352,496 bytes; emulator outputs collapsed mostly to one class; rejected and removed; FP32 restored.",rejected
+ME14,whole_meal_segmentation,YOLO11L_seg_instance_masks,selected_foodseg103_49_meal_images,49,set_level_f1,0.503,F1,"49 selected images, 14 of 15 classes, 112 pairs; research only; fallback to grid; not production accuracy.",research
+ME15,whole_meal_segmentation,grid_3x3_baseline,selected_foodseg103_49_meal_images,49,set_level_f1,0.364,F1,Same 49 images; research baseline.,research
+ME16,whole_meal_segmentation,paired_per_image_f1_difference,selected_foodseg103_49_meal_images,49,paired_t_test_p_value,0.0077,p-value,Per-image F1 paired test (segmentation 0.498 vs grid 0.358); distinct from set-level F1 0.503 vs 0.364. Recall difference p=0.5032 (not significant).,research
+ME17,weight_calibration,ECUSTFD_class_conditional_regression,18_classes_with_n_ge_4,160,mean_within_class_MAPE,12.0,percent,160 groups / 154 masks; within-class only; cross-class 88-90%; not end-to-end; not wired into serving.,research
+ME18,board_tinycnn_research,FP32,internal_1080_images_4_coarse_classes,1080,top1_accuracy,74.26,percent,"4 coarse classes mapped from 15 ingredients; PC; board not received, never flashed.",research
+ME19,board_tinycnn_research,PTQ_fake_quant_simulation,internal_1080_images_4_coarse_classes,1080,top1_accuracy,74.44,percent,Python fake-quant simulation; not board/firmware; C header 8/8 is file-level only.,research
+ME20,board_tinycnn_research,QAT,internal_1080_images_4_coarse_classes,1080,top1_accuracy,73.52,percent,"Abandoned (lower than PTQ); older 75.83% on 4,339 images is retired.",abandoned
